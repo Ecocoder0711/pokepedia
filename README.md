@@ -283,26 +283,12 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ---
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
 ## 🙏 Acknowledgments
 
 - [PokeAPI](https://pokeapi.co/) - The RESTful Pokémon API
 - [Flutter](https://flutter.dev/) - UI framework
 - [Lottie Files](https://lottiefiles.com/) - Animations
 - Pokémon and all respective names are trademark of Nintendo
-
----
-
-## 📧 Contact
-
-**Your Name** - [@yourhandle](https://twitter.com/yourhandle)
-
-Project Link: [https://github.com/yourusername/pokepedia](https://github.com/yourusername/pokepedia)
 
 ---
 
